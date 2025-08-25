@@ -54,10 +54,10 @@ python main.py
 Данные автоматически скачиваются и подготавливаются
 
 Модель обучается с логированием метрик и гиперпараметров в ClearML
-(ClearML results page)[https://app.clear.ml/projects/9a569bea2d6c4ba89d3027f11f96e73d/experiments/4540d229d7de448eaddab614202b5d35/output/log]
+[ClearML results page](https://app.clear.ml/projects/9a569bea2d6c4ba89d3027f11f96e73d/experiments/4540d229d7de448eaddab614202b5d35/output/log)
 
 Лучшая модель сохраняется в папку checkpoints/
-
+```bash
 Структура проекта
 .
 ├── BERT.py           # LightningModule для модели
@@ -67,3 +67,4 @@ python main.py
 ├── main.py           # Точка входа для обучения
 ├── requirements.txt  # Зависимости проекта
 └── clearml.conf      # Конфигурация ClearML (локально, не в репо)
+```
